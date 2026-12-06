@@ -117,9 +117,6 @@ class sotelosint:
 
             if not '@' in self.name:
                 self.nameH = self.name + "@gmail.com"
-            elif not any(dom in self.name for dom in ['gmail', 'hotmail', '.com']): #Comprueba si falta cualquiera de estas cosas
-                self.nameH, self.rest = self.name.split("@", 1)
-                self.nameH = self.nameH + "@gmail.com"
             else:
                 self.nameH = self.name
 
